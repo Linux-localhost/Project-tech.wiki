@@ -14,7 +14,7 @@ Registeren:
 ## Wireflow
 
 Wireflow:
-![wireflow](https://Linux-localhost.github.io/Project-tech/img/progressive-enhancement/Wireflow.png)
+![wireflow](https://linux-localhost.github.io/Project-tech/img/progressive-enhancement/Wireflow.png)
 
 Happy flow:
 ![happyflow](https://Linux-localhost.github.io/Project-tech/img/progressive-enhancement/happy-flow.png)
