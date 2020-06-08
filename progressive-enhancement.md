@@ -17,7 +17,7 @@ In the following image, you will see how I am going to use progressive enhanceme
 In the first section, you will see my dating app feature containing only HTML, after that, you will see my dating app feature with HTML & CSS and as
 final you will see my dating app feature with HTML, CSS & javascript
 
-![group1](https://Linux-localhost.github.io/project-tech/img/progressive-enhancement/all-in-1.jpg)
+![group1](https://Linux-localhost.github.io/Project-tech/img/progressive-enhancement/all-in-1.jpg)
 
 
 
