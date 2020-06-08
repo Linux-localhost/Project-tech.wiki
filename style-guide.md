@@ -7,7 +7,7 @@ When I want to get a nice date, I want to be able to register on a dating platfo
 
 This is my first design for my dating app feature, I've designed this in a short time to get some inspiration & ideas
 
-![Wireframe](https://Linux-localhost.github.io/project-tech/img/wireframe.png)
+![Wireframe](https://Linux-localhost.github.io/Project-tech/img/wireframe.png)
 
 
 
@@ -15,20 +15,20 @@ This is my first design for my dating app feature, I've designed this in a short
 
 if you want it to check it for yourself you can go this URL:
 
-[Visit page!](https://Linux-localhost.github.io/project-tech/static-website/index.html)
+[Visit page!](https://Linux-localhost.github.io/Project-tech/static-website/index.html)
 
 
 Homepage:
 
-![Homepage](https://Linux-localhost.github.io/project-tech/img/homepage.png)
+![Homepage](https://Linux-localhost.github.io/Project-tech/img/homepage.png)
 
 Login:
 
-![Login](https://Linux-localhost.github.io/project-tech/img/login.png)
+![Login](https://Linux-localhost.github.io/Project-tech/img/login.png)
 
 Register:
 
-![Register](https://Linux-localhost.github.io/project-tech/img/Register.png)
+![Register](https://Linux-localhost.github.io/Project-tech/img/Register.png)
 
 
 johnston, nate. (z.d.). Date [Foto]. retrieved from 
