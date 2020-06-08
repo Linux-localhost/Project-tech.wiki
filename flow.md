@@ -3,7 +3,7 @@
 ## Wireframe
 
 Homepage:
-![Design-1]()
+![Design-1](https://linux-localhost.github.io/Project-tech/img/progressive-enhancement/Design-1.png)
 
 Inloggen:
 ![Design-2](https://Linux-localhost.github.io/Project-tech/img/progressive-enhancement/Design-2.png)
