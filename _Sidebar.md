@@ -11,7 +11,7 @@ Design
 
 * [style-guide](https://github.com/Linux-localhost/Project-tech/wiki/style-guide)
 * [Static website](https://Linux-localhost.github.io/Project-tech/static-website/index.html)
-* [Heroku website](https://Linux-localhostdatingapp.herokuapp.com/index)
+* [Heroku website](https://rowinruizendaaldatingapp.herokuapp.com/index)
 
 
 # Front-end
