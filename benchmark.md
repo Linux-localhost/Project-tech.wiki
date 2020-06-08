@@ -78,9 +78,9 @@
 
 
 
-![Onderzoek1](https://Linux-localhost.github.io/project-tech/img/onderzoek1.png)
-![Onderzoek2](https://Linux-localhost.github.io/project-tech/img/onderzoek2.png)
-![font](https://Linux-localhost.github.io/project-tech/img/fonts.PNG)
+![Onderzoek1](https://Linux-localhost.github.io/Project-tech/img/onderzoek1.png)
+![Onderzoek2](https://Linux-localhost.github.io/Project-tech/img/onderzoek2.png)
+![font](https://Linux-localhost.github.io/Project-tech/img/fonts.PNG)
 
 **sources**
 
