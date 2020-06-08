@@ -20,4 +20,4 @@ Happy flow:
 ![happyflow](https://Linux-localhost.github.io/Project-tech/img/progressive-enhancement/happy-flow.png)
 
 Error state:
-![Errorstate](https://Linux-localhost.github.io/Project-tech/img/progressive-enhancement/error-state.png)
+![Errorstate](https://linux-localhost.github.io/Project-tech/img/progressive-enhancement/error-state.png)
