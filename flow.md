@@ -6,7 +6,7 @@ Homepage:
 ![Design-1](https://linux-localhost.github.io/Project-tech/img/progressive-enhancement/Design-1.png)
 
 Inloggen:
-![Design-2]()
+![Design-2](https://linux-localhost.github.io/Project-tech/img/progressive-enhancement/Design-2.png)
 
 Registeren:
 ![Design-3](https://Linux-localhost.github.io/Project-tech/img/progressive-enhancement/Design-3.png)
