@@ -54,6 +54,9 @@ the client-side javascript with the hamburger menu, but since that does not real
         })
 ```
 
+**Note**
+All images from the API are from [Unsplash](https://unsplash.com/) I do not own these 
+
 
 
 **Elements by tag name exercises**
