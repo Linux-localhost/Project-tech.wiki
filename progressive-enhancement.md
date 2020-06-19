@@ -17,7 +17,20 @@ In the following image, you will see how I am going to use progressive enhanceme
 In the first section, you will see my dating app feature containing only HTML, after that, you will see my dating app feature with HTML & CSS and as
 final you will see my dating app feature with HTML, CSS & javascript
 
-![group1](https://Linux-localhost.github.io/Project-tech/img/progressive-enhancement/all-in-1.jpg)
+![without-css](https://Linux-localhost.github.io/Project-tech/img/progressive-enhancement/without-css.png)
+
+
+As you can see, this is my website with only HTML (structure)
+
+![with-css](https://Linux-localhost.github.io/Project-tech/img/progressive-enhancement/with-css.png)
+
+My application while css is enabled, as we can see it is a lot prettier :)
+
+![Client-JS](https://Linux-localhost.github.io/Project-tech/img/progressive-enhancement/client-js.jpg)
+
+This is my client side javascript, the idea is that you can see registered members in a list, the list is made
+with the unsplash api, where I fetch images and make certain div's within the document object model. First I had
+the client side javascript with the hamburger menu, but since that does not really fit my website i removed that one
 
 
 
