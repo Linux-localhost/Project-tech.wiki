@@ -32,6 +32,28 @@ This is my client side javascript, the idea is that you can see registered membe
 with the unsplash api, where I fetch images and make certain div's within the document object model. First I had
 the client side javascript with the hamburger menu, but since that does not really fit my website i removed that one
 
+```js
+    const clientId = 'PERSONAL_TOKEN';
+    const url = `https://api.unsplash.com/search/photos/?client_id=${clientId}&query=female` //Query unsplash with paramter female
+
+    //Make a request
+    fetch(url)
+        .then(function (data) {
+            return data.json();
+        })
+
+        .then(function (data) {
+            for (let i = 0; i < 10; i++) { //Unsplash gives like 300 returns back so we only want 10
+                const picture = data.results[i].urls.regular;
+                const name = data.results[i].user.first_name;
+                const div = document.createElement('div');
+                div.setAttribute('class', 'card');
+                document.querySelector('.gallery div:nth-child(1)').appendChild(div);
+                document.getElementsByClassName('card')[i].innerHTML = `<img src="${picture}" alt=""> <h3>${name}</h3> <a href="#">Visit profile</a>`;
+            }
+        })
+```
+
 
 
 **Elements by tag name exercises**
