@@ -31,7 +31,10 @@ My application while CSS is enabled, as we can see it is a lot prettier :)
 This is my client-side javascript, the idea is that you can see registered members in a list, the list is made
 with the unsplash API, where I fetch images and make certain div's within the document object model. First I had
 the client-side javascript with the hamburger menu, but since that does not really fit my website I removed that one
+but it is a possible progressive enhancement feature.
 
+![Client-JS](https://Linux-localhost.github.io/Project-tech/img/progressive-enhancement/hamburger.PNG)
+ 
 ```js
     const clientId = 'PERSONAL_TOKEN';
     const url = `https://api.unsplash.com/search/photos/?client_id=${clientId}&query=female` //Query unsplash with paramter female
