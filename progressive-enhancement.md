@@ -72,7 +72,7 @@ HTMLElement.prototype.pseudoStyle = function(element, prop, value) {
 
 
 window.onload = function() {
-  weatherBalloon(3425505); // Amsterdam
+  weatherBalloon(2759794); // Amsterdam
 };
 
 function weatherBalloon(cityID) {
