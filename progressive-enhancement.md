@@ -28,14 +28,14 @@ My application while CSS is enabled, as we can see it is a lot prettier :)
 
 ![Client-JS](https://Linux-localhost.github.io/Project-tech/img/progressive-enhancement/client-js.jpg)
 
-This is my client-side javascript, the idea is that the login background changes on the basis of the temprature (Amsterdam) so for example if it is warmer then 16 celcius the background color will be : a summer theme, if it is cold the background will be a winter theme. I have made use of the openweather API & the unsplash API combined.
+This is my client-side javascript, the idea is that the login background changes on the basis of the temperature (Amsterdam) so for example, if it is warmer then 16 Celcius the background color will be: a summer theme if it is cold the background will be a winter theme. I have made use of the open weather API & the Unsplash API combined.
 
-The openweather API will search for the temprature and with an outcome it will call the unsplash API to get the images. to have more overview I've decided to make :
+The open weather API will search for the temperature and with an outcome, it will call the Unsplash API to get the images. to have more overview I've decided to make :
 ```js
   const searchTerms = {
   Winter: 'winter date',
   Summer: 'Summer date',
-  Autum: 'Autumn walk',
+  Autumn: 'Autumn walk',
 };
 ```
 
@@ -45,7 +45,7 @@ Wich i call on with:
     await SearchPhotos(searchTerms.Summer);
 ```
 
-Here is the code that i've written so far:
+Here is the code that I've written so far:
 ```js
 
 const UID = {
@@ -137,7 +137,7 @@ async function SearchPhotos(query) {
 }
 ```
 
-AS you can see I've used the async method to wait on certain functions to be executed before it contiunes and I made it that everytime the API gets a other images of the unsplash API to make it more likeable, here are the results:
+AS you can see I've used the async method to wait on certain functions to be executed before it continues and I made it that every time the API gets an other image of the Unsplash API to make it more likable, here are the results:
 
 Summer theme:
 
@@ -161,7 +161,7 @@ All images from the API are from [Unsplash](https://unsplash.com/) I do not own 
 
 ## Second progressive enhancement Login:
 
-Besides working on the API I also made something with the login system: if the entered email is not a valid email the login button will be disabled, if the user enters a correct one the button will be enabled:
+Besides working on the API I also made something with the login system: if the entered email is not a valid email the login button will be disabled if the user enters a correct one the button will be enabled:
 
 ![Disabled](https://github.com/Linux-localhost/Project-tech/wiki/images/login-disabled.png)
 ![Disabled](https://github.com/Linux-localhost/Project-tech/wiki/images/login-enabled.png)
