@@ -28,34 +28,132 @@ My application while CSS is enabled, as we can see it is a lot prettier :)
 
 ![Client-JS](https://Linux-localhost.github.io/Project-tech/img/progressive-enhancement/client-js.jpg)
 
-This is my client-side javascript, the idea is that you can see registered members in a list, the list is made
-with the unsplash API, where I fetch images and make certain div's within the document object model. First I had
-the client-side javascript with the hamburger menu, but since that does not really fit my website I removed that one
-but it is a possible progressive enhancement feature.
+This is my client-side javascript, the idea is that the login background changes on the basis of the temprature (Amsterdam) so for example if it is warmer then 16 celcius the background color will be : a summer theme, if it is cold the background will be a winter theme. I have made use of the openweather API & the unsplash API combined.
 
-![Client-JS](https://Linux-localhost.github.io/Project-tech/img/progressive-enhancement/hamburger.PNG)
- 
+The openweather API will search for the temprature and with an outcome it will call the unsplash API to get the images. to have more overview I've decided to make :
 ```js
-    const clientId = 'PERSONAL_TOKEN';
-    const url = `https://api.unsplash.com/search/photos/?client_id=${clientId}&query=female` //Query unsplash with paramter female
-
-    //Make a request
-    fetch(url)
-        .then(function (data) {
-            return data.json();
-        })
-
-        .then(function (data) {
-            for (let i = 0; i < 10; i++) { //Unsplash gives like 300 returns back so we only want 10
-                const picture = data.results[i].urls.regular;
-                const name = data.results[i].user.first_name;
-                const div = document.createElement('div');
-                div.setAttribute('class', 'card');
-                document.querySelector('.gallery div:nth-child(1)').appendChild(div);
-                document.getElementsByClassName('card')[i].innerHTML = `<img src="${picture}" alt=""> <h3>${name}</h3> <a href="#">Visit profile</a>`;
-            }
-        })
+  const searchTerms = {
+  Winter: 'winter date',
+  Summer: 'Summer date',
+  Autum: 'Autumn walk',
+};
 ```
+
+Wich i call on with:
+```js
+  if (celcius > 16 || celcius == 16) {
+    await SearchPhotos(searchTerms.Summer);
+```
+
+Here is the code that i've written so far:
+```js
+
+const UID = {
+  _current: 0,
+  getNew: function() {
+    this._current++;
+    return this._current;
+  },
+};
+
+
+HTMLElement.prototype.pseudoStyle = function(element, prop, value) {
+  const _this = this;
+  const _sheetId = 'pseudoStyles';
+  const _head = document.head || document.getElementsByTagName('head')[0];
+  const _sheet = document.getElementById(_sheetId) || document.createElement('style');
+  _sheet.id = _sheetId;
+  const className = 'pseudoStyle' + UID.getNew();
+
+  _this.className += ' '+className;
+  _sheet.innerHTML += '\n.'+className+':'+element+'{'+prop+':'+value+'}';
+  _head.appendChild(_sheet);
+  return this;
+};
+
+
+window.onload = function() {
+  weatherBalloon(3425505); // Amsterdam
+};
+
+function weatherBalloon(cityID) {
+  const key = 'a807ac1b2374a10b9edc07dd13418814'; // Api key
+  fetch('https://api.openweathermap.org/data/2.5/weather?id=' + cityID + '&appid=' + key) // Fetch data met url
+      .then(function(resp) {
+        return resp.json();
+      }) // Convert data to json
+      .then(function(data) {
+        drawWeather(data); // voer functie drawWeather uit
+      })
+      .catch(function() {
+        // catch any errors
+      });
+}
+
+const array = [];
+const searchTerms = {
+  Winter: 'winter',
+  Summer: 'Summer date',
+  Autum: 'Autumn walk',
+};
+
+async function drawWeather(d) {
+  const image = document.querySelector('.cta');
+  const celcius = Math.round(parseFloat(d.main.temp) - 273.15); // Reken uit naar celcius
+
+  if (celcius > 16 || celcius == 16) {
+    await SearchPhotos(searchTerms.Summer);
+    const pickRandom = Math.floor(Math.random() * array.length);
+    // eslint-disable-next-line quotes
+    image.pseudoStyle("before", "background", "url(" + array[pickRandom] + ") no-repeat center center /cover");
+  } else if (celcius > 10 && celcius < 12) {
+    await SearchPhotos(searchTerms.Autum);
+    // eslint-disable-next-line quotes
+    const pickRandom = Math.floor(Math.random() * array.length);
+    image.pseudoStyle("before", "background", "url(" + array[pickRandom] + ") no-repeat center center /cover");
+  } else {
+    await SearchPhotos(searchTerms.Winter);
+    // eslint-disable-next-line quotes
+    const pickRandom = Math.floor(Math.random() * array.length);
+    image.pseudoStyle("before", "background", "url(" + array[pickRandom] + ") no-repeat center center /cover");
+  }
+}
+
+async function SearchPhotos(query) {
+  const clientId = '7_I2_eqOL7SqtjVSdqeKxZYRziIsOVciO9AsUO48nwM';
+  const url = `https://api.unsplash.com/search/photos/?client_id=${clientId}&query=${query}`;
+
+  // Make a request
+  await fetch(url)
+      .then(function(data) {
+        return data.json();
+      })
+
+      .then(function(data) {
+        for (let i = 0; i < data.results.length; i++) {
+          array.push(data.results[i].urls.regular);
+        }
+      });
+}
+```
+
+AS you can see I've used the async method to wait on certain functions to be executed before it contiunes and I made it that everytime the API gets a other images of the unsplash API to make it more likeable, here are the results:
+
+Summer theme:
+
+![Summer](https://github.com/Linux-localhost/Project-tech/wiki/images/Weather-1.png)
+![Summer](https://github.com/Linux-localhost/Project-tech/wiki/images/Weather-2.png)
+
+Autumn theme:
+
+![Autumn](https://github.com/Linux-localhost/Project-tech/wiki/images/Weather-3.png)
+![Autumn](https://github.com/Linux-localhost/Project-tech/wiki/images/Weather-4.png)
+
+
+Winter theme:
+
+![Autumn](https://github.com/Linux-localhost/Project-tech/wiki/images/Weather-5.png)
+![Autumn](https://github.com/Linux-localhost/Project-tech/wiki/images/Weather-6.png)
 
 **Note**
 All images from the API are from [Unsplash](https://unsplash.com/) I do not own these 
