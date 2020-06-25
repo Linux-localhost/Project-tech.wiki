@@ -76,7 +76,7 @@ window.onload = function() {
 };
 
 function weatherBalloon(cityID) {
-  const key = 'a807ac1b2374a10b9edc07dd13418814'; // Api key
+  const key = 'PRIVATE_KEY'; // Api key
   fetch('https://api.openweathermap.org/data/2.5/weather?id=' + cityID + '&appid=' + key) // Fetch data met url
       .then(function(resp) {
         return resp.json();
@@ -119,7 +119,7 @@ async function drawWeather(d) {
 }
 
 async function SearchPhotos(query) {
-  const clientId = '7_I2_eqOL7SqtjVSdqeKxZYRziIsOVciO9AsUO48nwM';
+  const clientId = 'PRIVATE_KEY';
   const url = `https://api.unsplash.com/search/photos/?client_id=${clientId}&query=${query}`;
 
   // Make a request
