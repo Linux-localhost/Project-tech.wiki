@@ -26,7 +26,6 @@ As you can see, this is my website with only HTML (structure)
 
 My application while CSS is enabled, as we can see it is a lot prettier :)
 
-![Client-JS](https://Linux-localhost.github.io/Project-tech/img/progressive-enhancement/client-js.jpg)
 
 This is my client-side javascript, the idea is that the login background changes on the basis of the temprature (Amsterdam) so for example if it is warmer then 16 celcius the background color will be : a summer theme, if it is cold the background will be a winter theme. I have made use of the openweather API & the unsplash API combined.
 
