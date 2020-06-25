@@ -159,6 +159,17 @@ Winter theme:
 All images from the API are from [Unsplash](https://unsplash.com/) I do not own these 
 
 
+## Second progressive enhancement Login:
+
+Besides working on the API I also made something with the login system: if the entered email is not a valid email the login button will be disabled, if the user enters a correct one the button will be enabled:
+
+![Disabled](https://github.com/Linux-localhost/Project-tech/wiki/images/login-disabled.png)
+![Disabled](https://github.com/Linux-localhost/Project-tech/wiki/images/login-enabled.png)
+
+There is also a toggle option to show the password that you entered:
+
+![Disabled](https://github.com/Linux-localhost/Project-tech/wiki/images/show-password.png)
+
 
 **Elements by tag name exercises**
 ```
