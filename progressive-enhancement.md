@@ -136,7 +136,7 @@ async function SearchPhotos(query) {
 }
 ```
 
-AS you can see I've used the async method to wait on certain functions to be executed before it continues and I made it that every time the API gets an other image of the Unsplash API to make it more likable, here are the results:
+AS you can see I've used the async method to wait on certain functions to be executed before it continues and I made it that every time the API gets another image of the Unsplash API to make it more likable, here are the results:
 
 Summer theme:
 
@@ -275,9 +275,9 @@ The querySelector method (without the All part) works in a similar way. This one
 
 **sources**
 
-Berners-Lee, T. (z.d.). JavaScript and the Browser :: Eloquent JavaScript. Retrieved on 11 may 2020, from https://eloquentjavascript.net/13_browser.html
+Berners-Lee, T. (z.d.). JavaScript and the Browser :: Eloquent JavaScript. Retrieved on 11 May 2020, from https://eloquentjavascript.net/13_browser.html
 
-Marketingtermen. (z.d.). Wat is progressive enhancement? Retrieved on 11 may 2020, from
+Marketingtermen. (z.d.). What is progressive enhancement? Retrieved on 11 May 2020, from
 https://www.marketingtermen.nl/begrip/progressive-enhancement
 
-Nietzsche, F. (z.d.). The Document Object Model :: Eloquent JavaScript. Retrieved on 11 may 2020, from https://eloquentjavascript.net/14_dom.html#c_mDHDYNTxd7
+Nietzsche, F. (z.d.). The Document Object Model :: Eloquent JavaScript. Retrieved on 11 May 2020, from https://eloquentjavascript.net/14_dom.html#c_mDHDYNTxd7
